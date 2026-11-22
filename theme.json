@@ -1,0 +1,41 @@
+{
+  "organization": "tejaromalius-labs",
+  "name": "LABS",
+  "division": "01",
+  "max_cards": 8,
+  "featured_names": [
+    "Comprenchmark",
+    "BitonicBreaker"
+  ],
+  "colors": {
+    "bg": "#130d0c",
+    "bg2": "#241716",
+    "surface": "#31201c",
+    "raised": "#4f3027",
+    "brass": "#d4ab78",
+    "bronze": "#8b5236",
+    "copper": "#b26f4a",
+    "oxblood": "#6f1f2d",
+    "crimson": "#a34b53",
+    "bone": "#ead8c5",
+    "parchment": "#cbb49f",
+    "ash": "#a58a7c",
+    "line": "#755345",
+    "ink": "#1e1211",
+    "accent": "#d4ab78"
+  },
+  "brand": {
+    "kicker": "// TEJAROMALIUS / DIVISION 01",
+    "name": "LABS",
+    "deck": "01",
+    "domain": "THE RESEARCH CHAMBER",
+    "tagline": "BUILD. MEASURE. QUESTION.",
+    "voice": "RIGOR / DISCOVERY / DEPTH",
+    "trinity": [
+      "METHOD",
+      "EVIDENCE",
+      "SYSTEMS"
+    ],
+    "accent": "#d4ab78"
+  }
+}
