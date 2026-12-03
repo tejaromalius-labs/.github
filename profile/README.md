@@ -4,12 +4,13 @@
 
 </div>
 
-<sub><code>MANIFEST</code></sub>
+#### `MANIFEST`
 
-**Labs** · Systems thinking, technical experiments, and research-oriented engineering.<br />
-<sub><a href="https://github.com/Tejaromalius">Tejaromalius</a> · <a href="https://github.com/tejaromalius-contributes">Contributes</a> · <a href="https://github.com/tejaromalius-snax">Snax</a> · <a href="https://github.com/tejaromalius-labs?tab=repositories">All Repositories</a></sub>
+**Labs** · Systems thinking, technical experiments, and research-oriented engineering.
 
-<sub><a href="https://github.com/tejaromalius-labs"><code>LABS · SYSTEMS &amp; RESEARCH</code></a></sub>
+[Tejaromalius](https://github.com/Tejaromalius) · [Contributes](https://github.com/tejaromalius-contributes) · [Snax](https://github.com/tejaromalius-snax) · [All Repositories](https://github.com/tejaromalius-labs?tab=repositories)
+
+#### [`LABS · SYSTEMS & RESEARCH`](https://github.com/tejaromalius-labs)
 
 <!-- REPOSITORY_REGISTRY:START -->
 <table><tbody>
