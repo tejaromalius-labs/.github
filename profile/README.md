@@ -8,7 +8,7 @@
 
 **Labs** · Systems thinking, technical experiments, and research-oriented engineering.
 
-[Tejaromalius](https://github.com/Tejaromalius) · [Contributes](https://github.com/tejaromalius-contributes) · [Snax](https://github.com/tejaromalius-snax) · [All Repositories](https://github.com/tejaromalius-labs?tab=repositories)
+[Tejaromalius](https://github.com/Tejaromalius) · [Contributes](https://github.com/tejaromalius-contributes) · [Snax](https://github.com/tejaromalius-snax)
 
 #### [`LABS · SYSTEMS & RESEARCH`](https://github.com/tejaromalius-labs)
 
